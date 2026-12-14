@@ -1,11 +1,11 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Nicolas%20Londo%C3%B1o&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%40%20PUCMM%20%C2%B7%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Nicolas Londoño header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Nicolas%20Londo%C3%B1o&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Nicolas Londoño header" />
 </p>
 
 <p align="center">
   <a href="https://github.com/niko-londono">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Nicolas+Londo%C3%B1o;Computer+Science+student+%40+PUCMM;I+build+web+apps+%26+dashboards;Finance+%2B+code+%3D+%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Nicolas+Londo%C3%B1o;Software+Engineer+%26+Web+Developer;I+build+web+apps+%26+dashboards;Finance+%2B+code+%3D+%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
 
@@ -25,7 +25,8 @@
 
 ```js
 const nicolas = {
-  role:       "Computer Science student @ PUCMM",
+  role:       "Software Engineer · Web Developer",
+  education:  "B.Sc. Computer Science — PUCMM",
   focus:      ["Web development", "Data dashboards", "Fintech tools"],
   currently:  "Building web apps to track investments and personal finance",
   values:     "Committed to giving my best every single day",
@@ -33,10 +34,10 @@ const nicolas = {
 };
 ```
 
-- 🎓 Studying **Computer Science** at **PUCMM** (Dominican Republic)
+- 🎓 **Computer Science** graduate from **PUCMM** (Dominican Republic)
 - 🌱 Constantly improving — in code and in every aspect of life
 - 📊 Passionate about **finance + technology**: dashboards, portfolios and trading tools
-- 🤝 Open to collaborating on web projects and internships
+- 🤝 Open to new professional opportunities and collaborations
 
 ---
 
@@ -57,18 +58,6 @@ const nicolas = {
   <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white" alt="Looker Studio" />
   <img src="https://img.shields.io/badge/Excel%20%2F%20Sheets-217346?style=flat-square&logo=googlesheets&logoColor=white" alt="Sheets" />
 </p>
-
----
-
-### 🚀 Featured projects
-
-| Project | Description | Stack |
-|---|---|---|
-| 📈 [**swing-trading-app**](https://github.com/niko-londono/swing-trading-app) | Web app portfolio for swing trading | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| 💰 [**HAPI**](https://github.com/niko-londono/HAPI) | Monthly status dashboard for my investments | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| 🏠 [**LANDING-CLAUIDA**](https://github.com/niko-londono/LANDING-CLAUIDA) | Landing page for an interior design studio | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| 🧾 [**DIANA**](https://github.com/niko-londono/DIANA) | Personal finance tracker | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| 🌐 [**Landing-Page**](https://github.com/niko-londono/Landing-Page) | Modern responsive landing page | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
 ---
 
